@@ -1,0 +1,1340 @@
+{
+  "root": {
+    "item": [
+      {
+        "att": "",
+        "cn": "草",
+        "id": 1,
+        "is_dou": 0,
+        "en": [
+          "grass"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "水",
+        "id": 2,
+        "is_dou": 0,
+        "en": [
+          "water"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "火",
+        "id": 3,
+        "is_dou": 0,
+        "en": [
+          "fire"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "飞行",
+        "id": 4,
+        "is_dou": 0,
+        "en": [
+          "flying"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "电",
+        "id": 5,
+        "is_dou": 0,
+        "en": [
+          "electric"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "机械",
+        "id": 6,
+        "is_dou": 0,
+        "en": [
+          "steel"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "地面",
+        "id": 7,
+        "is_dou": 0,
+        "en": [
+          "ground"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "普通",
+        "id": 8,
+        "is_dou": 0,
+        "en": [
+          "normal"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "冰",
+        "id": 9,
+        "is_dou": 0,
+        "en": [
+          "ice"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "超能",
+        "id": 10,
+        "is_dou": 0,
+        "en": [
+          "psychic"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "战斗",
+        "id": 11,
+        "is_dou": 0,
+        "en": [
+          "fight"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "光",
+        "id": 12,
+        "is_dou": 0,
+        "en": [
+          "light"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "暗影",
+        "id": 13,
+        "is_dou": 0,
+        "en": [
+          "dark"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "神秘",
+        "id": 14,
+        "is_dou": 0,
+        "en": [
+          "myth"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "龙",
+        "id": 15,
+        "is_dou": 0,
+        "en": [
+          "dragon"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "圣灵",
+        "id": 16,
+        "is_dou": 0,
+        "en": [
+          "saint"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "次元",
+        "id": 17,
+        "is_dou": 0,
+        "en": [
+          "dimension"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "远古",
+        "id": 18,
+        "is_dou": 0,
+        "en": [
+          "ancient"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "邪灵",
+        "id": 19,
+        "is_dou": 0,
+        "en": [
+          "demon"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "自然",
+        "id": 20,
+        "is_dou": 0,
+        "en": [
+          "nature"
+        ]
+      },
+      {
+        "att": "1 10",
+        "cn": "草 超能",
+        "id": 21,
+        "is_dou": 1,
+        "en": [
+          "grass",
+          "psychic"
+        ]
+      },
+      {
+        "att": "1 11",
+        "cn": "草 战斗",
+        "id": 22,
+        "is_dou": 1,
+        "en": [
+          "grass",
+          "fight"
+        ]
+      },
+      {
+        "att": "1 13",
+        "cn": "草 暗影",
+        "id": 23,
+        "is_dou": 1,
+        "en": [
+          "grass",
+          "dark"
+        ]
+      },
+      {
+        "att": "2 10",
+        "cn": "水 超能",
+        "id": 24,
+        "is_dou": 1,
+        "en": [
+          "water",
+          "psychic"
+        ]
+      },
+      {
+        "att": "2 13",
+        "cn": "水 暗影",
+        "id": 25,
+        "is_dou": 1,
+        "en": [
+          "water",
+          "dark"
+        ]
+      },
+      {
+        "att": "2 15",
+        "cn": "水 龙",
+        "id": 26,
+        "is_dou": 1,
+        "en": [
+          "water",
+          "dragon"
+        ]
+      },
+      {
+        "att": "3 4",
+        "cn": "火 飞行",
+        "id": 27,
+        "is_dou": 1,
+        "en": [
+          "fire",
+          "flying"
+        ]
+      },
+      {
+        "att": "3 15",
+        "cn": "火 龙",
+        "id": 28,
+        "is_dou": 1,
+        "en": [
+          "fire",
+          "dragon"
+        ]
+      },
+      {
+        "att": "3 10",
+        "cn": "火 超能",
+        "id": 29,
+        "is_dou": 1,
+        "en": [
+          "fire",
+          "psychic"
+        ]
+      },
+      {
+        "att": "4 10",
+        "cn": "飞行 超能",
+        "id": 30,
+        "is_dou": 1,
+        "en": [
+          "flying",
+          "psychic"
+        ]
+      },
+      {
+        "att": "12 4",
+        "cn": "光 飞行",
+        "id": 31,
+        "is_dou": 1,
+        "en": [
+          "flying",
+          "light"
+        ]
+      },
+      {
+        "att": "4 15",
+        "cn": "飞行 龙",
+        "id": 32,
+        "is_dou": 1,
+        "en": [
+          "flying",
+          "dragon"
+        ]
+      },
+      {
+        "att": "5 3",
+        "cn": "电 火",
+        "id": 33,
+        "is_dou": 1,
+        "en": [
+          "electric",
+          "fire"
+        ]
+      },
+      {
+        "att": "5 9",
+        "cn": "电 冰",
+        "id": 34,
+        "is_dou": 1,
+        "en": [
+          "electric",
+          "ice"
+        ]
+      },
+      {
+        "att": "5 11",
+        "cn": "电 战斗",
+        "id": 35,
+        "is_dou": 1,
+        "en": [
+          "electric",
+          "fight"
+        ]
+      },
+      {
+        "att": "13 5",
+        "cn": "暗影 电",
+        "id": 36,
+        "is_dou": 1,
+        "en": [
+          "electric",
+          "dark"
+        ]
+      },
+      {
+        "att": "6 7",
+        "cn": "机械 地面",
+        "id": 37,
+        "is_dou": 1,
+        "en": [
+          "steel",
+          "ground"
+        ]
+      },
+      {
+        "att": "6 10",
+        "cn": "机械 超能",
+        "id": 38,
+        "is_dou": 1,
+        "en": [
+          "steel",
+          "psychic"
+        ]
+      },
+      {
+        "att": "6 15",
+        "cn": "机械 龙",
+        "id": 39,
+        "is_dou": 1,
+        "en": [
+          "steel",
+          "dragon"
+        ]
+      },
+      {
+        "att": "7 15",
+        "cn": "地面 龙",
+        "id": 40,
+        "is_dou": 1,
+        "en": [
+          "ground",
+          "dragon"
+        ]
+      },
+      {
+        "att": "11 7",
+        "cn": "战斗 地面",
+        "id": 41,
+        "is_dou": 1,
+        "en": [
+          "ground",
+          "fight"
+        ]
+      },
+      {
+        "att": "7 13",
+        "cn": "地面 暗影",
+        "id": 42,
+        "is_dou": 1,
+        "en": [
+          "ground",
+          "dark"
+        ]
+      },
+      {
+        "att": "9 15",
+        "cn": "冰 龙",
+        "id": 43,
+        "is_dou": 1,
+        "en": [
+          "ice",
+          "dragon"
+        ]
+      },
+      {
+        "att": "9 12",
+        "cn": "冰 光",
+        "id": 44,
+        "is_dou": 1,
+        "en": [
+          "ice",
+          "light"
+        ]
+      },
+      {
+        "att": "9 13",
+        "cn": "冰 暗影",
+        "id": 45,
+        "is_dou": 1,
+        "en": [
+          "ice",
+          "dark"
+        ]
+      },
+      {
+        "att": "10 9",
+        "cn": "超能 冰",
+        "id": 46,
+        "is_dou": 1,
+        "en": [
+          "psychic",
+          "ice"
+        ]
+      },
+      {
+        "att": "11 3",
+        "cn": "战斗 火",
+        "id": 47,
+        "is_dou": 1,
+        "en": [
+          "fight",
+          "fire"
+        ]
+      },
+      {
+        "att": "11 13",
+        "cn": "战斗 暗影",
+        "id": 48,
+        "is_dou": 1,
+        "en": [
+          "fight",
+          "dark"
+        ]
+      },
+      {
+        "att": "12 14",
+        "cn": "光 神秘",
+        "id": 49,
+        "is_dou": 1,
+        "en": [
+          "light",
+          "myth"
+        ]
+      },
+      {
+        "att": "13 14",
+        "cn": "暗影 神秘",
+        "id": 50,
+        "is_dou": 1,
+        "en": [
+          "dark",
+          "myth"
+        ]
+      },
+      {
+        "att": "14 10",
+        "cn": "神秘 超能",
+        "id": 51,
+        "is_dou": 1,
+        "en": [
+          "myth",
+          "psychic"
+        ]
+      },
+      {
+        "att": "16 12",
+        "cn": "圣灵 光",
+        "id": 52,
+        "is_dou": 1,
+        "en": [
+          "saint",
+          "light"
+        ]
+      },
+      {
+        "att": "4 14",
+        "cn": "飞行 神秘",
+        "id": 53,
+        "is_dou": 1,
+        "en": [
+          "flying",
+          "myth"
+        ]
+      },
+      {
+        "att": "7 10",
+        "cn": "地面 超能",
+        "id": 54,
+        "is_dou": 1,
+        "en": [
+          "ground",
+          "psychic"
+        ]
+      },
+      {
+        "att": "13 15",
+        "cn": "暗影 龙",
+        "id": 55,
+        "is_dou": 1,
+        "en": [
+          "dark",
+          "dragon"
+        ]
+      },
+      {
+        "att": "16 13",
+        "cn": "圣灵 暗影",
+        "id": 56,
+        "is_dou": 1,
+        "en": [
+          "saint",
+          "dark"
+        ]
+      },
+      {
+        "att": "18 11",
+        "cn": "远古 战斗",
+        "id": 57,
+        "is_dou": 1,
+        "en": [
+          "ancient",
+          "fight"
+        ]
+      },
+      {
+        "att": "3 14",
+        "cn": "火 神秘",
+        "id": 58,
+        "is_dou": 1,
+        "en": [
+          "myth",
+          "fire"
+        ]
+      },
+      {
+        "att": "12 11",
+        "cn": "光 战斗",
+        "id": 59,
+        "is_dou": 1,
+        "en": [
+          "light",
+          "fight"
+        ]
+      },
+      {
+        "att": "14 11",
+        "cn": "神秘 战斗",
+        "id": 60,
+        "is_dou": 1,
+        "en": [
+          "myth",
+          "fight"
+        ]
+      },
+      {
+        "att": "17 11",
+        "cn": "次元 战斗",
+        "id": 61,
+        "is_dou": 1,
+        "en": [
+          "dimension",
+          "fight"
+        ]
+      },
+      {
+        "att": "19 14",
+        "cn": "邪灵 神秘",
+        "id": 62,
+        "is_dou": 1,
+        "en": [
+          "demon",
+          "myth"
+        ]
+      },
+      {
+        "att": "18 15",
+        "cn": "远古 龙",
+        "id": 63,
+        "is_dou": 1,
+        "en": [
+          "ancient",
+          "dragon"
+        ]
+      },
+      {
+        "att": "12 17",
+        "cn": "光 次元",
+        "id": 64,
+        "is_dou": 1,
+        "en": [
+          "light",
+          "dimension"
+        ]
+      },
+      {
+        "att": "18 16",
+        "cn": "远古 圣灵",
+        "id": 65,
+        "is_dou": 1,
+        "en": [
+          "ancient",
+          "saint"
+        ]
+      },
+      {
+        "att": "2 11",
+        "cn": "水 战斗",
+        "id": 66,
+        "is_dou": 1,
+        "en": [
+          "water",
+          "fight"
+        ]
+      },
+      {
+        "att": "5 15",
+        "cn": "电 龙",
+        "id": 67,
+        "is_dou": 1,
+        "en": [
+          "electric",
+          "dragon"
+        ]
+      },
+      {
+        "att": "12 3",
+        "cn": "光 火",
+        "id": 68,
+        "is_dou": 1,
+        "en": [
+          "light",
+          "fire"
+        ]
+      },
+      {
+        "att": "12 13",
+        "cn": "光 暗影",
+        "id": 69,
+        "is_dou": 1,
+        "en": [
+          "light",
+          "dark"
+        ]
+      },
+      {
+        "att": "19 15",
+        "cn": "邪灵 龙",
+        "id": 70,
+        "is_dou": 1,
+        "en": [
+          "demon",
+          "dragon"
+        ]
+      },
+      {
+        "att": "18 14",
+        "cn": "远古 神秘",
+        "id": 71,
+        "is_dou": 1,
+        "en": [
+          "ancient",
+          "myth"
+        ]
+      },
+      {
+        "att": "6 17",
+        "cn": "机械 次元",
+        "id": 72,
+        "is_dou": 1,
+        "en": [
+          "steel",
+          "dimension"
+        ]
+      },
+      {
+        "att": "11 15",
+        "cn": "战斗 龙",
+        "id": 73,
+        "is_dou": 1,
+        "en": [
+          "fight",
+          "dragon"
+        ]
+      },
+      {
+        "att": "11 20",
+        "cn": "战斗 自然",
+        "id": 74,
+        "is_dou": 1,
+        "en": [
+          "fight",
+          "nature"
+        ]
+      },
+      {
+        "att": "19 6",
+        "cn": "邪灵 机械",
+        "id": 75,
+        "is_dou": 1,
+        "en": [
+          "demon",
+          "steel"
+        ]
+      },
+      {
+        "att": "5 17",
+        "cn": "电 次元",
+        "id": 76,
+        "is_dou": 1,
+        "en": [
+          "electric",
+          "dimension"
+        ]
+      },
+      {
+        "att": "18 3",
+        "cn": "远古 火",
+        "id": 77,
+        "is_dou": 1,
+        "en": [
+          "ancient",
+          "fire"
+        ]
+      },
+      {
+        "att": "16 11",
+        "cn": "圣灵 战斗",
+        "id": 78,
+        "is_dou": 1,
+        "en": [
+          "saint",
+          "fight"
+        ]
+      },
+      {
+        "att": "16 17",
+        "cn": "圣灵 次元",
+        "id": 79,
+        "is_dou": 1,
+        "en": [
+          "saint",
+          "dimension"
+        ]
+      },
+      {
+        "att": "16 5",
+        "cn": "圣灵 电",
+        "id": 80,
+        "is_dou": 1,
+        "en": [
+          "saint",
+          "electric"
+        ]
+      },
+      {
+        "att": "18 7",
+        "cn": "远古 地面",
+        "id": 81,
+        "is_dou": 1,
+        "en": [
+          "ancient",
+          "ground"
+        ]
+      },
+      {
+        "att": "18 1",
+        "cn": "远古 草",
+        "id": 82,
+        "is_dou": 1,
+        "en": [
+          "ancient",
+          "grass"
+        ]
+      },
+      {
+        "att": "20 15",
+        "cn": "自然 龙",
+        "id": 83,
+        "is_dou": 1,
+        "en": [
+          "nature",
+          "dragon"
+        ]
+      },
+      {
+        "att": "9 14",
+        "cn": "冰 神秘",
+        "id": 84,
+        "is_dou": 1,
+        "en": [
+          "ice",
+          "myth"
+        ]
+      },
+      {
+        "att": "4 13",
+        "cn": "飞行 暗影",
+        "id": 85,
+        "is_dou": 1,
+        "en": [
+          "flying",
+          "dark"
+        ]
+      },
+      {
+        "att": "9 3",
+        "cn": "冰 火",
+        "id": 86,
+        "is_dou": 1,
+        "en": [
+          "ice",
+          "fire"
+        ]
+      },
+      {
+        "att": "9 4",
+        "cn": "冰 飞行",
+        "id": 87,
+        "is_dou": 1,
+        "en": [
+          "ice",
+          "flying"
+        ]
+      },
+      {
+        "att": "20 16",
+        "cn": "自然 圣灵",
+        "id": 88,
+        "is_dou": 1,
+        "en": [
+          "nature",
+          "saint"
+        ]
+      },
+      {
+        "att": "222 16",
+        "cn": "混沌 圣灵",
+        "id": 89,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "saint"
+        ]
+      },
+      {
+        "att": "18 19",
+        "cn": "远古 邪灵",
+        "id": 90,
+        "is_dou": 1,
+        "en": [
+          "ancient",
+          "demon"
+        ]
+      },
+      {
+        "att": "20 9",
+        "cn": "自然 冰",
+        "id": 91,
+        "is_dou": 1,
+        "en": [
+          "nature",
+          "ice"
+        ]
+      },
+      {
+        "att": "222 13",
+        "cn": "混沌 暗影",
+        "id": 92,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "dark"
+        ]
+      },
+      {
+        "att": "222 11",
+        "cn": "混沌 战斗",
+        "id": 93,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "fight"
+        ]
+      },
+      {
+        "att": "222 10",
+        "cn": "混沌 超能",
+        "id": 94,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "psychic"
+        ]
+      },
+      {
+        "att": "16 10",
+        "cn": "圣灵 超能",
+        "id": 95,
+        "is_dou": 1,
+        "en": [
+          "saint",
+          "psychic"
+        ]
+      },
+      {
+        "att": "222 7",
+        "cn": "混沌 地面",
+        "id": 96,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "ground"
+        ]
+      },
+      {
+        "att": "13 19",
+        "cn": "暗影 邪灵",
+        "id": 97,
+        "is_dou": 1,
+        "en": [
+          "dark",
+          "demon"
+        ]
+      },
+      {
+        "att": "222 18",
+        "cn": "混沌 远古",
+        "id": 98,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "ancient"
+        ]
+      },
+      {
+        "att": "222 19",
+        "cn": "混沌 邪灵",
+        "id": 99,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "demon"
+        ]
+      },
+      {
+        "att": "16 7",
+        "cn": "圣灵 地面",
+        "id": 100,
+        "is_dou": 1,
+        "en": [
+          "saint",
+          "ground"
+        ]
+      },
+      {
+        "att": "3 13",
+        "cn": "火 暗影",
+        "id": 101,
+        "is_dou": 1,
+        "en": [
+          "fire",
+          "dark"
+        ]
+      },
+      {
+        "att": "12 10",
+        "cn": "光 超能",
+        "id": 102,
+        "is_dou": 1,
+        "en": [
+          "light",
+          "psychic"
+        ]
+      },
+      {
+        "att": "6 11",
+        "cn": "机械 战斗",
+        "id": 103,
+        "is_dou": 1,
+        "en": [
+          "steel",
+          "fight"
+        ]
+      },
+      {
+        "att": "4 5",
+        "cn": "飞行 电",
+        "id": 104,
+        "is_dou": 1,
+        "en": [
+          "flying",
+          "electric"
+        ]
+      },
+      {
+        "att": "222 4",
+        "cn": "混沌 飞行",
+        "id": 105,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "flying"
+        ]
+      },
+      {
+        "att": "222 15",
+        "cn": "混沌 龙",
+        "id": 106,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "dragon"
+        ]
+      },
+      {
+        "att": "222 3",
+        "cn": "混沌 火",
+        "id": 107,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "fire"
+        ]
+      },
+      {
+        "att": "16 3",
+        "cn": "圣灵 火",
+        "id": 108,
+        "is_dou": 1,
+        "en": [
+          "saint",
+          "fire"
+        ]
+      },
+      {
+        "att": "7 14",
+        "cn": "地面 神秘",
+        "id": 109,
+        "is_dou": 1,
+        "en": [
+          "ground",
+          "myth"
+        ]
+      },
+      {
+        "att": "222 17",
+        "cn": "混沌 次元",
+        "id": 110,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "dimension"
+        ]
+      },
+      {
+        "att": "222 9",
+        "cn": "混沌 冰",
+        "id": 111,
+        "is_dou": 1,
+        "en": [
+          "chaos",
+          "ice"
+        ]
+      },
+      {
+        "att": "20 14",
+        "cn": "自然 神秘",
+        "id": 112,
+        "is_dou": 1,
+        "en": [
+          "nature",
+          "myth"
+        ]
+      },
+      {
+        "att": "226 19",
+        "cn": "虚空 邪灵",
+        "id": 113,
+        "is_dou": 1,
+        "en": [
+          "void",
+          "demon"
+        ]
+      },
+      {
+        "att": "226 222",
+        "cn": "虚空 混沌",
+        "id": 114,
+        "is_dou": 1,
+        "en": [
+          "void",
+          "chaos"
+        ]
+      },
+      {
+        "att": "16 224",
+        "cn": "圣灵 轮回",
+        "id": 115,
+        "is_dou": 1,
+        "en": [
+          "saint",
+          "samsara"
+        ]
+      },
+      {
+        "att": "2 17",
+        "cn": "水 次元",
+        "id": 116,
+        "is_dou": 1,
+        "en": [
+          "water",
+          "dimension"
+        ]
+      },
+      {
+        "att": "16 14",
+        "cn": "圣灵 神秘",
+        "id": 117,
+        "is_dou": 1,
+        "en": [
+          "saint",
+          "myth"
+        ]
+      },
+      {
+        "att": "6 14",
+        "cn": "机械 神秘",
+        "id": 118,
+        "is_dou": 1,
+        "en": [
+          "steel",
+          "myth"
+        ]
+      },
+      {
+        "att": "2 14",
+        "cn": "水 神秘",
+        "id": 119,
+        "is_dou": 1,
+        "en": [
+          "water",
+          "myth"
+        ]
+      },
+      {
+        "att": "17 15",
+        "cn": "次元 龙",
+        "id": 120,
+        "is_dou": 1,
+        "en": [
+          "dimension",
+          "dragon"
+        ]
+      },
+      {
+        "att": "20 10",
+        "cn": "自然 超能",
+        "id": 121,
+        "is_dou": 1,
+        "en": [
+          "nature",
+          "psychic"
+        ]
+      },
+      {
+        "att": "5 6",
+        "cn": "电 机械",
+        "id": 122,
+        "is_dou": 1,
+        "en": [
+          "electric",
+          "steel"
+        ]
+      },
+      {
+        "att": "14 224",
+        "cn": "神秘 轮回",
+        "id": 123,
+        "is_dou": 1,
+        "en": [
+          "myth",
+          "samsara"
+        ]
+      },
+      {
+        "att": "2 6",
+        "cn": "水 机械",
+        "id": 124,
+        "is_dou": 1,
+        "en": [
+          "water",
+          "steel"
+        ]
+      },
+      {
+        "att": "3 6",
+        "cn": "火 机械",
+        "id": 125,
+        "is_dou": 1,
+        "en": [
+          "fire",
+          "steel"
+        ]
+      },
+      {
+        "att": "1 6",
+        "cn": "草 机械",
+        "id": 126,
+        "is_dou": 1,
+        "en": [
+          "grass",
+          "steel"
+        ]
+      },
+      {
+        "att": "18 5",
+        "cn": "远古 电",
+        "id": 127,
+        "is_dou": 1,
+        "en": [
+          "ancient",
+          "electric"
+        ]
+      },
+      {
+        "att": "16 4",
+        "cn": "圣灵 飞行",
+        "id": 128,
+        "is_dou": 1,
+        "en": [
+          "saint",
+          "flying"
+        ]
+      },
+      {
+        "att": "18 6",
+        "cn": "远古 机械",
+        "id": 129,
+        "is_dou": 1,
+        "en": [
+          "ancient",
+          "steel"
+        ]
+      },
+      {
+        "att": "18 12",
+        "cn": "远古 光",
+        "id": 130,
+        "is_dou": 1,
+        "en": [
+          "ancient",
+          "light"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "王",
+        "id": 221,
+        "is_dou": 0,
+        "en": [
+          "king"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "混沌",
+        "id": 222,
+        "is_dou": 0,
+        "en": [
+          "chaos"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "神灵",
+        "id": 223,
+        "is_dou": 0,
+        "en": [
+          "deity"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "轮回",
+        "id": 224,
+        "is_dou": 0,
+        "en": [
+          "samsara"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "虫",
+        "id": 225,
+        "is_dou": 0,
+        "en": [
+          "insect"
+        ]
+      },
+      {
+        "att": "",
+        "cn": "虚空",
+        "id": 226,
+        "is_dou": 0,
+        "en": [
+          "void"
+        ]
+      }
+    ]
+  }
+}
